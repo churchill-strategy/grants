@@ -1,6 +1,6 @@
 {
- "verified": "2026-11-16",
- "count": 78,
+ "verified": "2026-11-22",
+ "count": 83,
  "programs": [
   {
    "n": "Multiculturalism and Anti-Racism Program: Events",
@@ -121,7 +121,7 @@
    ],
    "next": "",
    "d": "One-time events marking a 100th anniversary or more (in 25-year increments) of a significant local historical event or personality. May 31 deadline covers next calendar year's events.",
-   "el": "Local non-profits, band councils, Indigenous groups",
+   "el": "Local non-profits, band councils, Indigenous governments or groups, municipal administrations",
    "u": "https://www.canada.ca/en/canadian-heritage/services/funding/building-communities/anniversaries.html"
   },
   {
@@ -136,10 +136,10 @@
    "max": 500000,
    "amt": "Up to 50% of costs, max $500,000",
    "w": [],
-   "next": "Closed for 2026–27; update expected; future projects must start on/after Apr 1, 2027",
+   "next": "Closed for projects with expenses Apr 1, 2026 to Mar 31, 2027; an intake update was expected fall 2026; future projects must start on/after Apr 1, 2027. Contact the program with a brief project summary before the anniversary date.",
    "d": "Capital projects that restore or renovate a community building or outdoor space to mark a 100th+ anniversary.",
-   "el": "Local non-profits, municipalities, Indigenous groups",
-   "u": "https://www.canada.ca/en/canadian-heritage/services/funding/building-communities.html"
+   "el": "Local incorporated non-profits active 2+ years, band councils and Indigenous governments or organizations, municipalities in partnership with a community group",
+   "u": "https://www.canada.ca/en/canadian-heritage/services/funding/building-communities/legacy-fund.html"
   },
   {
    "n": "Canada Arts Presentation Fund: Programming",
@@ -199,17 +199,17 @@
     "Youth",
     "Anti-racism"
    ],
-   "max": null,
-   "amt": "Varies (~$1.2M to 130 groups in 2025)",
+   "max": 10000,
+   "amt": "Up to $10,000 per event or youth initiative",
    "w": [
     [
      "2026-06-08",
      "2026-07-13"
     ]
    ],
-   "next": "Next intake expected around June 2027",
+   "next": "Next intake date not announced; previous intake ran June to July",
    "d": "Anti-racism events and youth initiatives held Dec 1, 2026–Nov 30, 2027. Decisions for the 2026 round were due mid-October.",
-   "el": "Charities, non-profits, Indigenous organizations, public institutions (schools, municipalities)",
+   "el": "Registered charities, non-profits, First Nations, Inuit and Métis organizations, non-federal public institutions, grassroots and student groups, labour organizations",
    "u": "https://crrf-fcrr.ca/narf-events-youth-grants/"
   },
   {
@@ -229,10 +229,10 @@
      "2026-09-02"
     ]
    ],
-   "next": "Invited full applications due Dec 2026; next EOI expected summer 2027",
+   "next": "Invited full applications due Dec 4, 2026 (7:59 p.m. ET), grantees notified by mid-Feb 2027; next EOI expected summer 2027",
    "d": "Projects running Apr 1, 2027–Mar 31, 2028 that address systemic racism, public awareness, research and education, or intercultural community-building. Expression of Interest stage closed; shortlisted groups are invited to a full application.",
-   "el": "Registered charities, non-profits, First Nations, Inuit and Métis organizations",
-   "u": "https://crrf-fcrr.ca/2026/07/applications-open-2026-2027-narf-projects/"
+   "el": "Registered charities, non-profits, First Nations, Inuit and Métis organizations, non-federal public institutions (e.g. municipalities, school boards), labour organizations; grassroots groups not eligible",
+   "u": "https://crrf-fcrr.ca/narf-projects-grants/"
   },
   {
    "n": "Canada Summer Jobs 2027",
@@ -310,14 +310,14 @@
     "Projects"
    ],
    "max": 10000,
-   "amt": "Up to $5,000 (awareness) or $10,000",
+   "amt": "Stream 1: up to $5,000 · Stream 2: up to $10,000",
    "w": [
     [
      "2026-10-01",
      "2026-10-30"
     ]
    ],
-   "next": "Next intake expected fall 2027",
+   "next": "Notifications by Mar 31, 2027; next intake expected fall 2027",
    "d": "Public education on racism and initiatives that build organizations' capacity to address systemic racism.",
    "el": "Alberta community organizations",
    "u": "https://www.alberta.ca/anti-racism-grant"
@@ -344,7 +344,7 @@
     ]
    ],
    "next": "",
-   "d": "New community-driven programs, initiatives and events, including cultural festivals and celebrations. Apply through the GATE Front Office portal (needs a registered legal signing authority).",
+   "d": "New community-driven programs, initiatives and events, including cultural festivals and celebrations. Total Alberta government funding cannot exceed 50% of project costs (matching required). Apply through the GATE Front Office portal (needs a registered legal signing authority; registration can take up to 10 business days).",
    "el": "Alberta-based non-profits",
    "u": "https://www.alberta.ca/cip-project-grant"
   },
@@ -414,7 +414,7 @@
    ],
    "next": "Notifications Dec 15, 2026",
    "d": "Youth-led racial equity projects completed within 3–6 months (by May 31, 2027). Applicants under 18 need a consent letter.",
-   "el": "Youth with student ID and an institutional sponsor",
+   "el": "B.C. youth aged 16 to 24 enrolled in a B.C. secondary or post-secondary school who identify as Indigenous, racialized or racialized because of faith; needs student ID and an institutional sponsor",
    "u": "https://www2.gov.bc.ca/gov/content/governments/multiculturalism-anti-racism/anti-racism/youth-racial-equity-micro-grants"
   },
   {
@@ -427,14 +427,14 @@
     "Events & festivals"
    ],
    "max": 25000,
-   "amt": "Up to ~$25,000",
+   "amt": "Programming: up to $25,000 · Special Initiatives: up to $10,000",
    "w": [
     [
      null,
      "2027-03-31"
     ]
    ],
-   "next": "",
+   "next": "2026-27 intake closed; next deadline Mar 31, 2027 (annual)",
    "d": "Programming and special initiatives that share ethnocultural practices, traditions, languages and customs. One intake per year (March 31). No operating funding; Folklorama costs not eligible.",
    "el": "Manitoba ethnocultural non-profits incorporated 1+ year, activities open to all Manitobans",
    "u": "https://manitoba.ca/chc/grants/arts_culture/ecsp.html"
@@ -459,7 +459,7 @@
    ],
    "next": "Next deadline expected spring 2027 (previous cycle: Apr 1)",
    "d": "Cultural continuity, celebration of diversity, anti-oppression, intercultural connections, and Truth and Reconciliation projects in Saskatchewan.",
-   "el": "Saskatchewan non-profits registered 1+ year with an ethnocultural, multicultural, First Nations or Métis focus",
+   "el": "Saskatchewan non-profits incorporated 1+ full fiscal year with a cultural or multicultural mandate; First Nations, Tribal Councils, Métis Locals or Regions and municipalities in good standing with the Sask Lotteries Community Grant Program",
    "u": "https://www.saskculture.ca/news/2026-08-12-multicultural-initiatives-fund-project-open-for-applications"
   },
   {
@@ -477,12 +477,16 @@
     [
      "2026-07-22",
      "2026-08-19"
+    ],
+    [
+     "2027-07-21",
+     "2027-08-18"
     ]
    ],
-   "next": "Next intake expected summer 2027",
+   "next": "",
    "d": "Pilot new programs or build capacity to plan future programs and services.",
    "el": "Ontario non-profits, municipalities, First Nations",
-   "u": "https://otf.ca"
+   "u": "https://otf.ca/our-grants/community-investments-grants/seed-grant"
   },
   {
    "n": "Ontario Trillium Foundation: Grow Grant",
@@ -498,12 +502,16 @@
     [
      "2026-10-07",
      "2026-11-04"
+    ],
+    [
+     "2027-10-06",
+     "2027-11-03"
     ]
    ],
-   "next": "Next intake expected fall 2027",
+   "next": "",
    "d": "Scale up a proven program or service. Highly competitive (~8% funded).",
    "el": "Ontario non-profits, municipalities, First Nations",
-   "u": "https://otf.ca"
+   "u": "https://otf.ca/our-grants/community-investments-grants/grow-grant"
   },
   {
    "n": "Ontario Trillium Foundation: Capital Grant",
@@ -515,11 +523,20 @@
    ],
    "max": 200000,
    "amt": "$10,000–$200,000",
-   "w": [],
-   "next": "Expected Feb–Mar 2027 (2026 window: Feb 4–Mar 4)",
+   "w": [
+    [
+     "2026-02-04",
+     "2026-03-04"
+    ],
+    [
+     "2027-02-03",
+     "2027-03-03"
+    ]
+   ],
+   "next": "",
    "d": "Repairs, renovations, equipment and accessibility upgrades for community spaces.",
    "el": "Ontario non-profits, municipalities, First Nations",
-   "u": "https://otf.ca"
+   "u": "https://otf.ca/our-grants/community-investments-grants/capital-grant"
   },
   {
    "n": "Ontario Arts Council: Multi and Inter-Arts Projects",
@@ -568,14 +585,14 @@
    "w": [
     [
      null,
-     "2027-05-15"
+     "2026-05-15"
     ],
     [
      null,
-     "2027-10-15"
+     "2026-10-15"
     ]
    ],
-   "next": "",
+   "next": "2027 deadlines not yet posted (2026 deadlines: May 15 and Oct 15, 11:59)",
    "d": "Projects and events that share and celebrate cultural identities, raise awareness of diversity and equity, and build capacity of organizations serving equity-deserving communities. Applicant contribution required (15–25%).",
    "el": "N.S. non-profits, co-ops, charities, Mi'kmaw communities, social enterprises",
    "u": "https://cch.novascotia.ca/sites/default/files/inline/documents/bicf-guidelines.pdf"
@@ -652,11 +669,16 @@
     "Projects"
    ],
    "max": 20000,
-   "amt": "Seed up to $4,000 · Impact $4,001–$7,000 · Special Projects $7,001–$20,000",
-   "w": [],
-   "next": "Next intake expected spring 2027 (2026 deadline: Apr 7)",
+   "amt": "Space Subsidy up to $4,000 · Community Action up to $10,000 · System Impact up to $20,000",
+   "w": [
+    [
+     "2026-02-27",
+     "2026-04-07"
+    ]
+   ],
+   "next": "2027 intake not yet announced (2026 intake: Feb 27 to Apr 7)",
    "d": "Grassroots ethnocultural collectives addressing settlement challenges: community connections, mental health, trauma, education gaps, civic orientation. Festivals and stand-alone events not eligible.",
-   "el": "Ethnocultural collectives/non-profits; grassroots groups via a fiscal agent",
+   "el": "Edmonton ethnocultural collectives/non-profits with operating budgets of $200,000 or less; grassroots groups via an Edmonton fiscal agent",
    "u": "https://www.edmonton.ca/programs_services/funding_grants/grant-emerging-immigrant-refugee-communities"
   },
   {
@@ -672,13 +694,17 @@
    "amt": "$500–$2,500",
    "w": [
     [
-     "2027-03-01",
-     "2027-04-01"
+     "2026-03-01",
+     "2026-04-01"
+    ],
+    [
+     "2026-09-01",
+     "2026-10-01"
     ]
    ],
-   "next": "Fall batch deadline Oct 1 for Jan–Jun events",
+   "next": "2027 intakes not yet posted (2026 intakes: Mar 1 to Apr 1 and Sep 1 to Oct 1, closing 4:30 p.m.)",
    "d": "Community events and activities that deepen multicultural connections, celebrate Indigenous culture and increase inclusion.",
-   "el": "Registered organizations, community leagues; ad hoc groups",
+   "el": "Alberta-registered organizations (1+ year, e.g. community leagues), charities, businesses and BIAs; groups via a fiscal agent",
    "u": "https://www.edmonton.ca/programs_services/funding_grants/neighbourhood-connections-grant"
   },
   {
@@ -784,10 +810,10 @@
      "2026-09-01"
     ]
    ],
-   "next": "Spring 2027 intake expected",
+   "next": "Spring 2027 intake opens January 2027 and closes mid-February (exact dates to be posted)",
    "d": "Projects addressing belonging and wellbeing, cost of living, safety and more; encourages programs led by and for equity-deserving communities.",
    "el": "Registered charities / qualified donees in Calgary region",
-   "u": "https://calgaryfoundation.org"
+   "u": "https://calgaryfoundation.org/charities/grants/community-grants/"
   },
   {
    "n": "Edmonton Community Foundation: Community Grants",
@@ -800,8 +826,8 @@
     "Projects",
     "Capacity building"
    ],
-   "max": 50000,
-   "amt": "Up to $50,000 (first-time in 5 yrs)",
+   "max": 80000,
+   "amt": "Up to $50,000 (no Community Grant in last 5 yrs) · up to $80,000 (funded in last 5 yrs)",
    "w": [
     [
      null,
@@ -849,7 +875,7 @@
    "w": [],
    "next": "Annual deadline mid-January (2026: Jan 14, 1 p.m.); expect ~Jan 2027; register in the Community Investment Grant Portal now",
    "d": "Operating assistance for Edmonton non-profits working on social inclusion and equitable access to social services, multicultural programming, and recreation/amateur sport. Groups may receive only one City-funded operating grant a year (including EAC and Edmonton Heritage Council operating grants).",
-   "el": "Edmonton non-profits registered 1+ year; reserves under 2 years of operating costs",
+   "el": "Edmonton non-profits registered 1+ year; eligible operating expenses $2,500 to $500,000; 75%+ of participants in Edmonton; reserves under 2 years of operating costs",
    "u": "https://www.edmonton.ca/programs_services/funding_grants/community-investment-operating-grant"
   },
   {
@@ -862,12 +888,12 @@
     "Operating"
    ],
    "max": 50000,
-   "amt": "Up to $50,000 (or a share of operating expenses)",
+   "amt": "$2,500–$50,000 (or a share of operating expenses)",
    "w": [],
-   "next": "Check with the Grants Office (grants@edmonton.ca, 780-496-4933) for the next intake",
+   "next": "Last intake closed; check with the Grants Office (grants@edmonton.ca, 780-496-4933) for the next intake",
    "d": "Operating support for Indigenous-led organizations in Edmonton; award based on eligible operating expenses and number of applications.",
-   "el": "Indigenous-led Edmonton non-profits",
-   "u": "https://edmonton.ca/sites/default/files/public-files/Operating-Grant-for-Indigenous-led-Organizations-Program-Guide-2025.pdf"
+   "el": "Indigenous-led Edmonton non-profits (at least 50% of board, management and staff/volunteers Indigenous)",
+   "u": "https://www.edmonton.ca/programs_services/funding_grants/operating-grant-indigenous-led-organizations"
   },
   {
    "n": "Indigenous Relations Office Sponsorships",
@@ -901,7 +927,8 @@
    "next": "Usually three intakes a year (spring, summer, fall); check the page",
    "d": "Small block-level projects and events. Residents in revitalization neighbourhoods use the Revitalization Micro-Grant instead.",
    "el": "Edmonton residents and local groups",
-   "u": "https://www.edmonton.ca/programs_services/funding_grants/micro-neighbourhood-grant"
+   "u": "https://www.edmonton.ca/programs_services/funding_grants/micro-neighbourhood-grant",
+   "warn": "The City's program page is no longer online and the grant is not on the current funding list; confirm with the City (grants@edmonton.ca) before applying."
   },
   {
    "n": "Heritage Gathering Grant (HCIP)",
@@ -941,10 +968,10 @@
    "w": [
     [
      null,
-     "2026-08-25"
+     "2026-09-29"
     ]
    ],
-   "next": "2027 intake details not yet posted",
+   "next": "Next intake expected late summer 2027 (dates not yet posted)",
    "d": "Operating funding for Edmonton heritage organizations that research, preserve, interpret and share local heritage, including ethnocultural heritage societies.",
    "el": "Edmonton heritage non-profits with GAAP financial statements",
    "u": "https://edmontonheritage.ca/grants/hcip"
@@ -959,10 +986,10 @@
     "Projects",
     "Arts & heritage"
    ],
-   "max": 10000,
-   "amt": "Research & Development up to $10,000; Heritage Project grants larger",
+   "max": 20000,
+   "amt": "Research & Development up to $10,000; Heritage Project up to $20,000",
    "w": [],
-   "next": "2026 windows: R&D to Mar 9; Heritage Project Jul 13–Sep 9; expect similar timing in 2027",
+   "next": "Next intakes: Research & Development in January 2027, Heritage Project in March 2027 (2026 deadlines were Mar 9 and Apr 27)",
    "d": "Heritage projects that tell Edmonton stories, especially voices less heard; oral histories, exhibits, publications, community archives. FIRE grants separately support Indigenous resurgence projects.",
    "el": "Edmonton non-profits, charities and individuals",
    "u": "https://edmontonheritage.ca/grants/hcip"
@@ -977,12 +1004,17 @@
     "Arts & heritage",
     "Projects"
    ],
-   "max": null,
-   "amt": "Varies by stream",
-   "w": [],
-   "next": "Annual spring deadline (2026 cycle closed); expect spring 2027",
+   "max": 25000,
+   "amt": "Stream 1 $5,000 (individuals only); Stream 2 up to $10,000; Stream 3 up to $25,000",
+   "w": [
+    [
+     null,
+     "2026-05-01"
+    ]
+   ],
+   "next": "Annual spring deadline (2026 deadline was May 1); expect spring 2027",
    "d": "Three streams for Indigenous and equity-deserving artists and collectives, including artists facing barriers related to immigration status; useful for cultural performers and artist collectives within ethnocultural communities.",
-   "el": "Edmonton-based individuals and collectives (citizen, PR or open work permit)",
+   "el": "Edmonton-resident artists 18+ with a valid SIN and an existing arts practice, and collectives with a majority of eligible members; one application per deadline",
    "u": "https://www.edmontonarts.ca/calls-funding/funding/equity-and-access-in-the-arts"
   },
   {
@@ -1034,7 +1066,7 @@
    ],
    "next": "",
    "d": "Single-year grants for organizations aligned with EOCF's investment focus or responding to an emergent community need in central and northern Alberta. Third-party fundraising events are not eligible.",
-   "el": "Registered charities / qualified donees",
+   "el": "Alberta-based CRA-registered charities able to accept AGLC gaming funds, in central or northern Alberta",
    "u": "https://www.nhl.com/oilers/eocf/grants"
   },
   {
@@ -1056,7 +1088,7 @@
     ]
    ],
    "next": "",
-   "d": "Edmonton-headquartered utility funding sponsorships, charitable donations and multi-year partnerships in the communities it serves. Apply online any time; requests are reviewed twice a year after each submission deadline (outside Edmonton, once a year after Oct 15). Does not fund capital campaigns, infrastructure or general operating costs.",
+   "d": "Edmonton-headquartered utility. Sponsorships (critical needs, Indigenous initiatives, events and festivals, sustainability) are reviewed on an ongoing basis; apply at least 8 weeks before the event. Charitable partnerships for youth education programs have deadlines of Mar 15 (Edmonton) and Oct 15 (all communities); Edmonton charitable funding for 2026 is fully allocated. Does not fund capital campaigns, infrastructure, general operating costs, or political or religious causes.",
    "el": "Charities, non-profits, Indigenous communities in EPCOR service areas",
    "u": "https://www.epcor.com/ca/en/sustainability-community/community-investment/apply-for-funding.html"
   },
@@ -1078,12 +1110,12 @@
     ]
    ],
    "next": "",
-   "d": "Edmonton-headquartered power producer accepting online requests for sponsorship of events, projects or long-term initiatives in its focus areas (Wellbeing, Culture & Equity, Climate Action). Does not normally fund yearbook/program advertising or mass-mailed requests.",
+   "d": "Edmonton-headquartered power producer accepting online requests (no email or hard copy) for sponsorship of events, projects or long-term initiatives in communities where it operates. Does not fund operating or administrative expenses, advertising, religious or political projects, or support for individuals.",
    "el": "Non-profits and charities in Capital Power communities",
-   "u": "https://www.capitalpower.com/sustainability/community/request-for-support"
+   "u": "https://www.capitalpower.com/sustainability/community/request-for-support/"
   },
   {
-   "n": "Servus Credit Union: Sponsorships & Donations",
+   "n": "Servus Credit Union: Servus Feel Good Fund",
    "f": "Servus Credit Union",
    "lv": "Corporate",
    "r": "AB",
@@ -1092,7 +1124,7 @@
     "Events & festivals"
    ],
    "max": null,
-   "amt": "Varies (most budget decided by local branches)",
+   "amt": "Varies (one request per organization per year)",
    "w": [
     [
      "rolling",
@@ -1100,9 +1132,9 @@
     ]
    ],
    "next": "",
-   "d": "Alberta credit union; about 60% of its community investment budget is allocated by local branches, so approach your local Edmonton branch. Arts & culture and community heritage are listed focus areas. Reviews take up to 8 weeks.",
-   "el": "Registered organizations in Servus communities (not for-profits)",
-   "u": "https://servus.ca/Community/Partnership-funding"
+   "d": "Alberta credit union sponsorships and community investments for events and programs in its focus areas: community access, financial literacy and mental well-being. Apply online at least three months before the event or program; review takes up to 8 weeks. Does not fund operating expenses, capital campaigns, galas, golf tournaments, or religious or political initiatives.",
+   "el": "Registered non-profits, not-for-profits or societies with events or programs in Alberta",
+   "u": "https://servus.ca/about/our-impact/community/servus-feel-good-fund"
   },
   {
    "n": "ATB Financial: Sponsorships & ATB Community Foundation Donations",
@@ -1122,12 +1154,12 @@
     ]
    ],
    "next": "",
-   "d": "Sponsorships for festivals and community events across Alberta (ATB's fiscal year runs Apr 1–Mar 31; apply well ahead). Donations through the ATB Community Foundation focus on mental health, financial empowerment and children/youth innovation; committees review every two months, with decisions within ~90 days. Donations don't fund fundraising events or capital projects.",
+   "d": "Sponsorships for community events and initiatives in Alberta in four focus areas: Arts & Culture, Community & Social Development, Sports & Wellness, Business Markets & Agriculture. Apply through the online form at least 90 days ahead for requests of $5,000 or less, or 6 months ahead for larger requests (reviewed quarterly). Donations go through the ATB Community Foundation under separate guidelines. Does not fund fundraising events, facility capital or naming rights, or advocacy, political or religious initiatives.",
    "el": "Alberta non-profits/charities; religious events ineligible unless non-denominational community services",
    "u": "https://www.atb.com/company/community/sponsorship/sponsorship-guidelines/"
   },
   {
-   "n": "TD Corporate Donations & Sponsorships (TD Ready Commitment)",
+   "n": "TD Community Giving: Apply for Funding",
    "f": "TD Bank Group",
    "lv": "Corporate",
    "r": "Canada",
@@ -1136,12 +1168,29 @@
     "Community grants"
    ],
    "max": null,
-   "amt": "Normally ≤20% of an organization's operating budget",
-   "w": [],
-   "next": "Four application deadlines a year; check the funding page for the next one",
-   "d": "Community projects and events aligned with Financial Security, Vibrant Planet, Connected Communities or Better Health. TD has specifically funded newcomer settlement and integration organizations. No general fundraising drives or capital campaigns.",
-   "el": "Canadian non-profits and charities",
-   "u": "https://www.td.com/ca/en/about-td/ready-commitment/funding"
+   "amt": "TD funding normally 20% or less of an organization's operating budget; typically capped at $500,000 a year",
+   "w": [
+    [
+     null,
+     "2027-01-08"
+    ],
+    [
+     null,
+     "2027-04-09"
+    ],
+    [
+     null,
+     "2027-07-09"
+    ],
+    [
+     null,
+     "2027-10-08"
+    ]
+   ],
+   "next": "",
+   "d": "Community-led not-for-profit initiatives with measurable outcomes in three focus areas: jobs and workforce development, housing affordability, and entrepreneurship and small business support (e.g. newcomer employment programs). The portal is open year-round; applications are reviewed after each of four deadlines and roll to the next round if missed. No general fundraising, capital campaigns, conferences, fairs or media projects.",
+   "el": "Canadian registered charities, not-for-profits and municipalities (not religious organizations whose primary purpose is worship)",
+   "u": "https://www.td.com/ca/en/about-td/community-giving/apply-for-funding"
   },
   {
    "n": "TELUS Friendly Future Foundation: Edmonton & Northern Alberta Community Board",
@@ -1161,7 +1210,7 @@
    "u": "https://www.telus.com/en/social-impact/giving-back/community-grants"
   },
   {
-   "n": "Enbridge Fueling Futures",
+   "n": "Enbridge Community Investment: Apply for Funding",
    "f": "Enbridge",
    "lv": "Corporate",
    "r": "AB",
@@ -1171,20 +1220,11 @@
    ],
    "max": null,
    "amt": "Varies",
-   "w": [
-    [
-     null,
-     "2027-03-31"
-    ],
-    [
-     null,
-     "2027-09-30"
-    ]
-   ],
-   "next": "",
-   "d": "Community investment and sponsorship including 'celebrating culture and community' and honouring Indigenous peoples and cultures, for groups near Enbridge operations or pipeline rights-of-way. Enbridge's application guide references March 31 and September 30 review deadlines; confirm on the site.",
+   "w": [],
+   "next": "2026 applications closed; program reopens January 4, 2027 (closing date not posted)",
+   "d": "Community investment for projects that are important to the community, including youth education, social services, safety, environment, and Indigenous communities and organizations that honour Indigenous people and culture. Funding mainly goes to projects within 20 km of a pipeline right-of-way or near Enbridge operations. Does not fund religious, political or special-interest groups, sports, endowments or travel.",
    "el": "Non-profits near Enbridge operations",
-   "u": "https://www.enbridge.com/About-Us/Our-Values/Community-investment"
+   "u": "https://www.enbridge.com/about-us/our-values/corporate-citizenship/apply-for-funding"
   },
   {
    "n": "United Way of the Alberta Capital Region: Agency Funding",
@@ -1199,10 +1239,10 @@
    "max": 150000,
    "amt": "Up to $150,000",
    "w": [],
-   "next": "Not currently open; check United Way for the next call",
+   "next": "Front-Line Agency Funding and Social Sector Development Grants (multi-year) are closed and recipients notified; check United Way for the next call",
    "d": "Funding for front-line agencies working on mental well-being, educational success and financial security in the Edmonton region; relevant to ethnocultural groups delivering settlement and family supports.",
    "el": "Non-profit social service agencies in the Alberta Capital Region",
-   "u": "https://www.myunitedway.ca"
+   "u": "https://www.myunitedway.ca/connect-with-us/apply-for-funding/"
   },
   {
    "n": "AGLC Charitable Gaming Licences (casinos, raffles, bingo)",
@@ -1222,7 +1262,7 @@
     ]
    ],
    "next": "",
-   "d": "A major fundraising source for Edmonton cultural associations: eligible charitable groups volunteer at a casino event (usually two days) and share proceeds, or run licensed raffles. Proceeds must go to AGLC-approved charitable uses. Start with the free Eligibility for Gaming Licence application.",
+   "d": "A major fundraising source for Edmonton cultural associations: eligible charitable groups volunteer at a casino event and share regional proceeds, or run licensed raffles. Start with the free Eligibility for Gaming Licence application (about six weeks to review); wait times for a casino event range from about 1.5 to over 3 years depending on region. Proceeds must go to AGLC-approved charitable uses.",
    "el": "Charitable or religious groups meeting AGLC policy",
    "u": "https://aglc.ca/gaming/licences/casino"
   },
@@ -1251,12 +1291,12 @@
    "fo": [
     "Operating"
    ],
-   "max": null,
-   "amt": "Varies (two-year commitments)",
+   "max": 20000,
+   "amt": "Up to 50% of annual budget, to a maximum of $20,000",
    "w": [],
-   "next": "Two-year cycle; deadline has historically been Jan 31; new applicants must consult SaskCulture first",
+   "next": "Program under review; current round is an invitation-only pilot. Non-invited organizations can register interest via SaskCulture's form",
    "d": "Operational funding for community-based ethnocultural, multicultural, First Nations and Métis organizations, with priority for those reaching Indigenous peoples, youth, and northern or rural communities.",
-   "el": "Saskatchewan ethnocultural/multicultural non-profits (consultation required)",
+   "el": "Saskatchewan provincial or regional ethnocultural, multicultural or Indigenous non-profits (pilot limited to invited organizations; consult the Outreach Consultant)",
    "u": "https://www.saskculture.ca/programs/funding-programs/grants/multicultural-initiatives-fund-annual-funding"
   },
   {
@@ -1390,7 +1430,7 @@
      "2026-10-07"
     ]
    ],
-   "next": "Professional orgs cycle now covers 2027–2030; Community Arts Orgs cycle covers 2026–2027",
+   "next": "Professional orgs cycle covers 2027–2030 (applications closed Oct 7, 2026; results December 2026); Community Arts Orgs cycle covers 2026–2027 and will reopen for the 2028–2030 funding years",
    "d": "Unrestricted operating funding for Calgary non-profit arts organizations; professional and community streams on separate cycles.",
    "el": "Calgary non-profit arts organizations",
    "u": "https://calgaryartsdevelopment.com/?p=121589"
@@ -1405,17 +1445,17 @@
     "Arts & heritage"
    ],
    "max": null,
-   "amt": "Multi-year operating (by invitation)",
+   "amt": "By invitation: 3-year Operating Grant (2027–2029) or 2-year Program Support Grant (2027–2028)",
    "w": [
     [
-     "2026-11-02",
-     "2027-02-02"
+     null,
+     "2026-11-24"
     ]
    ],
    "next": "",
    "d": "Multi-year support for established Winnipeg arts organizations. Invitation required; contact WAC to confirm eligibility.",
    "el": "Invited Winnipeg arts organizations",
-   "u": "https://winnipegarts.ca"
+   "u": "https://winnipegarts.ca/grants/multi-year-grant-programs-for-arts-organizations"
   },
   {
    "n": "Ottawa: Major Arts & Cultural Festivals Program",
@@ -1458,10 +1498,10 @@
    "fo": [
     "Events & festivals"
    ],
-   "max": null,
-   "amt": "Varies; 25% minimum applicant contribution",
+   "max": 150000,
+   "amt": "$25,000 to $150,000 per request (max $150,000 per organization); 25% minimum applicant contribution",
    "w": [],
-   "next": "2027–28 investment year closed; watch for the 2028–29 intake",
+   "next": "2027–28 investment year closed; next intake expected fall 2027",
    "d": "Tourism-driving events and festivals, with priority for shoulder and winter seasons.",
    "el": "Alberta event and festival organizers",
    "u": "https://industry.travelalberta.com/programs-and-services/apply-for-grants/events-and-festivals-fund"
@@ -1478,7 +1518,7 @@
    "max": 6000,
    "amt": "Up to $6,000",
    "w": [],
-   "next": "Check BC Arts Council festivals page for the next intake",
+   "next": "Next intake expected to open early January 2027 and close mid-February 2027 (BC Arts Council 2026–27 grants calendar)",
    "d": "Local community arts festivals led by community arts organizations, Indigenous organizations or Indigenous governments. Professional Arts Festivals project stream (up to $25,000) closed Nov 12, 2026.",
    "el": "B.C. community arts and Indigenous organizations",
    "u": "https://www.bcartscouncil.ca/discipline/festivals/"
@@ -1507,8 +1547,8 @@
    "fo": [
     "Events & festivals"
    ],
-   "max": null,
-   "amt": "Varies",
+   "max": 75000,
+   "amt": "New (Emerging): up to $30,000 ($60,000 for events over $500,000) · Distinguished: up to $75,000; $50,000 minimum event budget",
    "w": [
     [
      "2026-11-01",
@@ -1619,7 +1659,7 @@
    "next": "",
    "d": "Arts projects with artistic merit and civic impact, including festivals and presentations.",
    "el": "Winnipeg arts organizations and collectives (not WAC multi-year recipients)",
-   "u": "https://winnipegarts.ca"
+   "u": "https://winnipegarts.ca/grants/project-grant-program-for-arts-organizations-collectives"
   },
   {
    "n": "Soutien aux festivals et aux événements culturels",
@@ -1630,13 +1670,121 @@
     "Events & festivals",
     "Arts & heritage"
    ],
-   "max": null,
-   "amt": "Varies (3 volets)",
-   "w": [],
-   "next": "2027 program posted; check the page for the deadline",
+   "max": 60000,
+   "amt": "Volet 1 up to $60,000 · Volet 2 up to $35,000 · Volet 3 up to $55,000 (first-time applicants max $10,000)",
+   "w": [
+    [
+     null,
+     "2026-11-15"
+    ]
+   ],
+   "next": "",
    "d": "Artistic festivals and cultural events at borough, city, metropolitan or international scale. New downtown events and film/TV festivals not eligible in 2027.",
    "el": "Montréal-based non-profit cultural or community organizations",
    "u": "https://montreal.ca/programmes/programme-de-soutien-aux-festivals-et-aux-evenements-culturels"
+  },
+  {
+   "n": "AFA: Volunteer Based Arts Organizations Operating",
+   "f": "Alberta Foundation for the Arts",
+   "lv": "Provincial",
+   "r": "AB",
+   "fo": [
+    "Operating",
+    "Arts & heritage"
+   ],
+   "max": null,
+   "amt": "Up to 10% of eligible expenses (plus up to 2% for organizations outside the Calgary and Edmonton metro regions)",
+   "w": [
+    [
+     null,
+     "2026-12-01"
+    ]
+   ],
+   "d": "Annual operating funding for volunteer-driven arts organizations that build community connections through public programming in dance, music, theatre, visual, literary or film arts. A good fit for volunteer-run cultural dance ensembles, choirs and music groups. Cultural protocol costs (such as honoraria for Elders and Knowledge Keepers) are eligible.",
+   "el": "Alberta-registered non-profit arts organizations operating at least one full fiscal year, mainly volunteer-run, with an Alberta address and at least 50% of the board living in Alberta. First-time applicants must contact AFA at least three months before the deadline.",
+   "u": "https://www.affta.ab.ca/funding/find-funding/voluntary-based-arts-organizations-operating-funding"
+  },
+  {
+   "n": "AFA: Arts Presenting Project Funding",
+   "f": "Alberta Foundation for the Arts",
+   "lv": "Provincial",
+   "r": "AB",
+   "fo": [
+    "Events & festivals",
+    "Arts & heritage",
+    "Projects"
+   ],
+   "max": null,
+   "amt": "Formula: up to 65% of fees paid to Alberta artists, up to 50% for other Canadian and international artists (international capped)",
+   "w": [
+    [
+     null,
+     "2026-12-01"
+    ]
+   ],
+   "d": "Reimburses part of the professional artist fees paid in the preceding year for public presentations (performing, visual and media, film and literary arts). Useful for cultural festivals and community presenters that book professional touring artists.",
+   "el": "Alberta-registered non-profits (plus churches, library boards, First Nations, Metis Settlements, agricultural societies, post-secondaries) operating at least one year that presented at least three touring professional artists in the past 12 months and paid them directly. Municipalities, schools and competitions are ineligible.",
+   "u": "https://www.affta.ab.ca/funding/find-funding/arts-presenting-project-funding"
+  },
+  {
+   "n": "Community Facility Enhancement Program (CFEP) Large",
+   "f": "Government of Alberta",
+   "lv": "Provincial",
+   "r": "AB",
+   "fo": [
+    "Capital"
+   ],
+   "max": 1000000,
+   "amt": "Over $125,000 up to $1,000,000; 1:1 matching required",
+   "w": [],
+   "next": "Annual cycle on the program page: expression of interest due May 15, invited applications open June 15 and close July 30, decisions in January; expect EOI deadline May 15, 2027",
+   "d": "Matching capital grants to buy, build, renovate, upgrade or expand public-use community facilities such as community halls and cultural centres, including equipment and planning or design fees. One project per application; one capital grant per facility per fiscal year.",
+   "el": "Alberta non-profits registered at least two years and in good standing (Societies Act, charities, etc.). Facility must be primarily for general public use; places of worship are excluded. Total Government of Alberta funding cannot exceed 50% of project cost.",
+   "u": "https://www.alberta.ca/community-facility-enhancement-program-large"
+  },
+  {
+   "n": "Muttart Foundation: Training Grants & Staff Bursaries",
+   "f": "The Muttart Foundation",
+   "lv": "Foundation",
+   "r": "AB",
+   "fo": [
+    "Capacity building",
+    "Staffing"
+   ],
+   "max": null,
+   "amt": "Training grants generally under $5,000; bursaries usually under $1,500 (leadership bursaries under $2,500)",
+   "w": [
+    [
+     "rolling",
+     "2099-12-31"
+    ]
+   ],
+   "d": "Edmonton-based foundation funding shared training for staff and key volunteers of several charities (course, instructor and room costs), plus individual professional development and leadership bursaries for charity staff. Apply at least one month before training (training grants) or three weeks before registration closes (bursaries).",
+   "el": "Registered charities in Alberta or Saskatchewan whose primary purpose is social services or early childhood education and care (e.g. immigrant-serving and ethnocultural social service charities). Training grants need multiple participating charities.",
+   "u": "https://www.muttart.org/training-and-funding/training/"
+  },
+  {
+   "n": "Black Heritage Fund (HCIP)",
+   "f": "Edmonton Heritage Council",
+   "c": "Edmonton",
+   "lv": "Foundation",
+   "r": "AB",
+   "fo": [
+    "Events & festivals",
+    "Arts & heritage"
+   ],
+   "max": 8000,
+   "amt": "Up to $4,000 for individuals, collectives and organizations; up to $8,000 for organizations working collaboratively",
+   "w": [
+    [
+     "2026-11-10",
+     "2026-11-29"
+    ]
+   ],
+   "next": "",
+   "d": "New for 2026: a partnership of the Edmonton Community Foundation, the City of Edmonton and the Edmonton Heritage Council ($80,000 available) supporting community-led gatherings and events that uplift African, Caribbean and Black (ACB) heritage in Edmonton, during Black History Month or any time of year. Examples include community gatherings, workshops, Elder-to-youth storytelling and speaking events; each initiative must include a public sharing component. Not for projects, fundraising, capital costs, organizational anniversaries or Heritage Festival pavilions. Initiatives cannot start until 8 weeks after the deadline and must be completed within a year. Closes Nov 29 at 11:59 p.m.; apply through the EHC online portal (ehc.smapply.ca).",
+   "el": "Individuals, collectives and registered non-profit societies in the Edmonton Metropolitan Region; applicant must be a Canadian citizen or permanent resident 18+ and up to date on EHC final reports. Educational institutions and government facilities are ineligible",
+   "u": "https://edmontonheritage.ca/grants/hcip#black-heritage-fund"
   }
  ]
 }
